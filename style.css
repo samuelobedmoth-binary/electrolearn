@@ -1,0 +1,175 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #172b3a;
+    padding-bottom: 85px;
+}
+
+header {
+    background: #102a43;
+    color: white;
+    padding: 22px 18px;
+    border-radius: 0 0 22px 22px;
+}
+
+.brand {
+    color: #36d6bd;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 23px;
+    margin-top: 25px;
+}
+
+header p {
+    color: #d5e5f2;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+main {
+    padding: 18px;
+}
+
+.section-title {
+    font-size: 18px;
+    margin: 20px 0 13px;
+}
+
+.welcome, .note, .course {
+    background: white;
+    padding: 17px;
+    border-radius: 13px;
+    margin: 15px 0;
+}
+
+.welcome p, .note p {
+    color: #64748b;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.card, .module-card {
+    background: white;
+    padding: 15px;
+    border-radius: 13px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px #0000000b;
+    cursor: pointer;
+}
+
+.symbol {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.card h3, .module-card h3 {
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.card p, .module-card p {
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 6px;
+}
+
+button {
+    background: #087f75;
+    color: white;
+    border: none;
+    padding: 11px 15px;
+    border-radius: 8px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.year-tabs, .semester-tabs {
+    display: flex;
+    gap: 8px;
+    margin: 14px 0;
+}
+
+.filter-btn {
+    flex: 1;
+    background: white;
+    color: #172b3a;
+    border: 1px solid #cbd5e1;
+}
+
+.filter-btn.active {
+    background: #087f75;
+    color: white;
+}
+
+.module-code {
+    color: #087f75;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    background: white;
+    color: #172b3a;
+    border: 1px solid #cbd5e1;
+    text-align: left;
+    margin: 9px 0;
+}
+
+nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 3px;
+    box-shadow: 0 -2px 12px #00000012;
+}
+
+nav button {
+    background: transparent;
+    color: #64748b;
+    padding: 7px 5px;
+    margin: 0;
+    font-size: 11px;
+}
+
+nav button.active {
+    color: #087f75;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 30px;
+}

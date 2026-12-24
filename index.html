@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="manifest" href="./manifest.json">
+
+<meta name="theme-color" content="#123456">
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#102a43">
+
+    <title>ElectroLearn</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">⚡ ElectroLearn</div>
+        <h1>Learn. Practice. Excel.</h1>
+        <p>Your Electrical Engineering learning companion.</p>
+    </header>
+
+    <main>
+
+        <section id="home" class="page active">
+            <div class="welcome">
+                <h3>Welcome, Student! 👋</h3>
+                <p>Ready to learn something new today?</p>
+            </div>
+
+            <h2 class="section-title">Explore your learning</h2>
+
+            <div class="grid">
+                <div class="card" onclick="showPage('courses')">
+                    <div class="symbol">📚</div>
+                    <h3>Study Notes</h3>
+                    <p>Explore electrical topics.</p>
+                </div>
+
+                <div class="card" onclick="showPage('papers')">
+                    <div class="symbol">📝</div>
+                    <h3>Past Papers</h3>
+                    <p>Prepare for examinations.</p>
+                </div>
+
+                <div class="card" onclick="showPage('quiz')">
+                    <div class="symbol">🧠</div>
+                    <h3>Quizzes</h3>
+                    <p>Test your knowledge.</p>
+                </div>
+
+                <div class="card" onclick="showPage('progress')">
+                    <div class="symbol">📊</div>
+                    <h3>My Progress</h3>
+                    <p>Track your learning.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="page">
+            <h2 class="section-title">NDEE Course Catalogue</h2>
+
+            <p>National Diploma in Electrical Engineering</p>
+
+            <h3>Select academic year</h3>
+
+            <div class="year-tabs">
+                <button id="year1Btn"
+                    class="filter-btn active"
+                    onclick="selectYear(1)">Year 1</button>
+
+                <button id="year2Btn"
+                    class="filter-btn"
+                    onclick="selectYear(2)">Year 2</button>
+            </div>
+
+            <h3>Select semester</h3>
+
+            <div class="semester-tabs">
+                <button id="sem1Btn"
+                    class="filter-btn active"
+                    onclick="selectSemester(1)">Semester 1</button>
+
+                <button id="sem2Btn"
+                    class="filter-btn"
+                    onclick="selectSemester(2)">Semester 2</button>
+            </div>
+
+            <h3>Industrial Training</h3>
+
+            <div class="semester-tabs">
+                <button class="filter-btn"
+                    onclick="showTraining(1)">Training I</button>
+
+                <button class="filter-btn"
+                    onclick="showTraining(2)">Training II</button>
+            </div>
+
+            <h3 id="catalogueTitle" class="section-title">
+                Year 1 - Semester 1
+            </h3>
+
+            <p id="moduleCount"></p>
+
+            <div id="moduleList"></div>
+        </section>
+
+        <section id="moduleDetail" class="page">
+            <h2 id="detailTitle" class="section-title">
+                Module Information
+            </h2>
+
+            <div class="note">
+                <p id="detailCode"></p>
+                <h3 id="detailName"></h3>
+                <p id="detailDescription"></p>
+            </div>
+
+            <div class="note">
+                <h3>Module Topics</h3>
+                <div id="topicList"></div>
+            </div>
+
+            <button onclick="showPage('courses')">
+                Back to Courses
+            </button>
+        </section>
+
+        <section id="papers" class="page">
+            <h2 class="section-title">Past Papers</h2>
+
+            <div class="note">
+                <h3>Examination Practice</h3>
+                <p>Past papers will be added here.</p>
+            </div>
+        </section>
+
+        <section id="quiz" class="page">
+            <h2 class="section-title">Electrical Engineering Quiz</h2>
+
+            <div class="note">
+                <p id="questionNumber">Question 1</p>
+
+                <h3 id="question">Loading question...</h3>
+
+                <div id="options"></div>
+
+                <p id="feedback"></p>
+
+                <button id="nextButton"
+                    onclick="nextQuestion()">Next question</button>
+            </div>
+        </section>
+
+        <section id="progress" class="page">
+            <h2 class="section-title">My Progress</h2>
+
+            <div class="note">
+                <h3>Quiz Performance</h3>
+                <h1 id="scoreDisplay">0</h1>
+                <p>Correct answers.</p>
+            </div>
+        </section>
+
+        <footer>
+            ElectroLearn © 2026
+        </footer>
+
+    </main>
+
+    <nav>
+        <button class="active"
+            onclick="showPage('home',this)">🏠<br>Home</button>
+
+        <button onclick="showPage('courses',this)">
+            📚<br>Courses</button>
+
+        <button onclick="showPage('papers',this)">
+            📝<br>Papers</button>
+
+        <button onclick="showPage('quiz',this)">
+            🧠<br>Quiz</button>
+
+        <button onclick="showPage('progress',this)">
+            📊<br>Progress</button>
+    </nav>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
